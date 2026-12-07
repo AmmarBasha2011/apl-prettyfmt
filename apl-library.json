@@ -2,7 +2,7 @@
   "name": "prettyfmt",
   "package": "prettyfmt",
   "version": "1.0.0",
-  "title": "مكتبة prettyfmt — مكتبة prettyfmt للغة APL للغة APL",
+  "title": "مكتبة prettyfmt للغة APL",
   "description": "مكتبة prettyfmt للغة APL. كلمات عربية للغة APL تلف حزمة prettyfmt.",
   "entry": "prettyfmt_funcs.py",
   "license": "PSF-2.0",

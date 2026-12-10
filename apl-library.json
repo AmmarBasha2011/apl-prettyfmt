@@ -1,20 +1,20 @@
 {
-  "name": "prettyfmt",
-  "package": "prettyfmt",
-  "version": "1.0.0",
-  "title": "مكتبة prettyfmt للغة APL",
-  "description": "مكتبة prettyfmt للغة APL. كلمات عربية للغة APL تلف حزمة prettyfmt.",
-  "entry": "prettyfmt_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "prettyfmt"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "prettyfmt"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-prettyfmt"
+ "name": "prettyfmt",
+ "package": "prettyfmt",
+ "version": "1.0.0",
+ "title": "مكتبة prettyfmt للغة APL",
+ "description": "تنسيق المخرجات النصية بأسماء عربية: الاختصار والجمع والأشكال.",
+ "entry": "prettyfmt_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "prettyfmt"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "prettyfmt"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-prettyfmt"
 }
